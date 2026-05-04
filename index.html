@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive JS Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">JS Lab 8 </div>
+
+    <button class="hamburger" id="hamburgerBtn">
+          ☰
+    </button>
+
+    <nav class="nav-menu" id="navMenu">
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="carousel">
+        <div class="carousel-wrapper" id="carouselWrapper">
+            <img src="https://placehold.co/900x400/90caf9/000000?text=Slide+1" class="slide" alt="Slide 1">
+            <img src="https://placehold.co/900x400/a5d6a7/000000?text=Slide+2" class="slide" alt="Slide 2">
+            <img src="https://placehold.co/900x400/ffcc80/000000?text=Slide+3" class="slide" alt="Slide 3">
+            <img src="https://placehold.co/900x400/ce93d8/000000?text=Slide+4" class="slide" alt="Slide 4">
+        </div>
+
+        <button class="arrow left" id="prevBtn">❮</button>
+        <button class="arrow right" id="nextBtn">❯</button>
+
+        <div class="indicators" id="indicators">
+            <button class="dot active" data-index="0"></button>
+            <button class="dot" data-index="1"></button>
+            <button class="dot" data-index="2"></button>
+            <button class="dot" data-index="3"></button>
+        </div>
+    </section>
+
+    <section class="images large-images">
+        <h2>Images for Large Devices</h2>
+        <div class="image-grid">
+            <img src="https://placehold.co/300x200/b3e5fc/000000?text=Large+1" alt="Large image 1">
+            <img src="https://placehold.co/300x200/c8e6c9/000000?text=Large+2" alt="Large image 2">
+            <img src="https://placehold.co/300x200/ffe0b2/000000?text=Large+3" alt="Large image 3">
+        </div>
+    </section>
+
+    <section class="images medium-images">
+        <h2>Images for Medium Devices</h2>
+        <div class="image-grid">
+            <img src="https://placehold.co/300x200/f8bbd0/000000?text=Medium+1" alt="Medium image 1">
+            <img src="https://placehold.co/300x200/d1c4e9/000000?text=Medium+2" alt="Medium image 2">
+            <img src="https://placehold.co/300x200/b2dfdb/000000?text=Medium+3" alt="Medium image 3">
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
